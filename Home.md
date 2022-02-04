@@ -1,4 +1,4 @@
 # MetaStore
 ## HowTo
-### Montoring Access
+- How to [[Monitor Access]]?
 
