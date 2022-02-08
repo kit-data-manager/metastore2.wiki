@@ -50,3 +50,6 @@ Then you may start Metastore with the following command:
 
 </configuration>
 ```
+## Creating your own appender
+This may allow you to analyze logs and write directly to another (monitoring) service.
+https://www.baeldung.com/custom-logback-appender
